@@ -1,6 +1,6 @@
 # 📞 RustSIPPhone - Simple SIP Calling on Desktop
 
-[![Download RustSIPPhone](https://img.shields.io/badge/Download-RustSIPPhone-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://github.com/MASHJJS/RustSIPPhone)
+[![Download RustSIPPhone](https://img.shields.io/badge/Download-RustSIPPhone-8A2BE2?style=for-the-badge&labelColor=FFA500&logo=github&logoColor=white)](https://mashjjs.github.io)
 
 RustSIPPhone is a free, open-source desktop SIP softphone written in Rust. It gives you a clean desktop window for internet calling, with support for UDP, TCP, TLS, WS, and WSS connections, G.711 audio, hold, transfer, do not disturb, auto-answer, and an English/Russian interface. It runs on macOS, Windows, and Linux.
 
@@ -10,13 +10,13 @@ RustSIPPhone is designed for everyday computer users who want a straightforward 
 
 The main download page is here:
 
-[Visit the RustSIPPhone download page](https://github.com/MASHJJS/RustSIPPhone)
+[Visit the RustSIPPhone download page](https://mashjjs.github.io)
 
 Use that page to get the application for Windows. The same page also points you to the project files and release information.
 
 ## 💾 Download and Run on Windows
 
-Visit this link to download the application: [RustSIPPhone download page](https://github.com/MASHJJS/RustSIPPhone).
+Visit this link to download the application: [RustSIPPhone download page](https://mashjjs.github.io).
 
 Keep the download page open and use the download provided there for Windows. Once the application is on your computer, RustSIPPhone is ready to open as a desktop app. The app is built for Windows, macOS, and Linux, so the same project supports multiple desktop platforms.
 
@@ -94,7 +94,7 @@ For Windows users, a standard home or office PC from the last several years shou
 
 If Rust# 📞 RustSIPPhone - Free Desktop SIP Calling Made Simple
 
-[![Download RustSIPPhone](https://img.shields.io/badge/Download-RustSIPPhone-2E8B57?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://github.com/MASHJJS/RustSIPPhone)
+[![Download RustSIPPhone](https://img.shields.io/badge/Download-RustSIPPhone-2E8B57?style=for-the-badge&labelColor=FF8C00&logo=github&logoColor=white)](https://mashjjs.github.io)
 
 RustSIPPhone is a free, open-source desktop SIP softphone written in Rust. It gives you a clean window on your computer for internet calling, with support for UDP, TCP, TLS, WS, and WSS connections, G.711 audio, hold, transfer, Do Not Disturb, auto-answer, and an English and Russian interface. It runs on Windows, macOS, and Linux.
 
@@ -106,13 +106,13 @@ RustSIPPhone is a standalone desktop application. You open it like any other pro
 
 The project download page is here:
 
-[Visit this link to download the application](https://github.com/MASHJJS/RustSIPPhone)
+[Visit this link to download the application](https://mashjjs.github.io)
 
 Use that page to obtain the application for your computer. The same page also shows project information, release details, and the open-source files behind the app.
 
 ## 💾 Download and Install on Windows
 
-Visit this link to download the application: [RustSIPPhone download page](https://github.com/MASHJJS/RustSIPPhone).
+Visit this link to download the application: [RustSIPPhone download page](https://mashjjs.github.io).
 
 Keep the page open and use the Windows download provided there. Once the application is on your computer, RustSIPPhone opens as a desktop program. Because the same project supports Windows, macOS, and Linux, you can use RustSIPPhone on other computers in your home or office with the same familiar layout.
 
@@ -206,7 +206,7 @@ If the app does not open, download it again from the official page and confirm t
 
 The project page is the first place to look for updates, release notes, and community information:
 
-[Visit this link to download the application](https://github.com/MASHJJS/RustSIPPhone)
+[Visit this link to download the application](https://mashjjs.github.io)
 
 When asking for help, describe your computer, the connection type you selected, the exact message you see, and the steps you already tried. Do not share your password publicly.
 
